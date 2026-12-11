@@ -1,0 +1,4 @@
+cd C:\Users\scott\OneDrive\Desktop\ftx-crm
+git add public
+git commit -m "Add public folder"
+git push
