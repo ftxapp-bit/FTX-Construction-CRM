@@ -19,7 +19,7 @@ export default function EstimatesPage() {
   }
 
   return (
-    <div style={{ padding: '32px 32px 32px 48px' }}>
+    <div style={{ padding: '32px 32px 32px 80px' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16 }}>
         <h1 style={{ fontSize: 28, margin: 0 }}>Estimates</h1>
         <button onClick={create} style={{ background: '#16a34a', color: 'white', border: 'none', padding: '8px 16px', borderRadius: 6 }}>+ New Estimate</button>

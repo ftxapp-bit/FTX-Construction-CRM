@@ -20,7 +20,7 @@ export default function ClientsPage() {
   }
 
   return (
-    <div style={{ padding: '32px 32px 32px 48px' }}>
+    <div style={{ padding: '32px 32px 32px 80px' }}>
       <h1 style={{ fontSize: 28, marginBottom: 16 }}>Clients</h1>
       <button onClick={add} style={{ background: '#16a34a', color: 'white', border: 'none', padding: '8px 16px', borderRadius: 6, marginBottom: 16 }}>+ Add Client</button>
       {list.map(c => (
