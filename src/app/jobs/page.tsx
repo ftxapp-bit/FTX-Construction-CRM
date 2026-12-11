@@ -21,15 +21,15 @@ export default function JobsPage() {
   }
 
   return (
-    <div style={{ padding: 32 }}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 16 }}>
-        <h1 style={{ fontSize: 24, margin: 0 }}>Jobs</h1>
-        <button onClick={create} style={{ background: '#16a34a', color: 'white', border: 'none', padding: '8px 16px', borderRadius: 6, cursor: 'pointer' }}>+ New Job</button>
+    <div style={{ padding: '32px 32px 32px 48px' }}>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16 }}>
+        <h1 style={{ fontSize: 28, margin: 0 }}>Jobs</h1>
+        <button onClick={create} style={{ background: '#16a34a', color: 'white', border: 'none', padding: '8px 16px', borderRadius: 6 }}>+ New Job</button>
       </div>
       {jobs.map(job => (
         <div key={job.id} onClick={() => setSelected(job)} style={{ border: '1px solid #ccc', padding: 16, marginBottom: 8, borderRadius: 8, cursor: 'pointer', background: selected?.id === job.id ? '#f0fdf4' : 'white' }}>
           <div style={{ fontWeight: 600 }}>{job.name}</div>
-          <div style={{ color: '#666' }}>{job.client}</div>
+          <div style={{ color: '#6b7280' }}>{job.client}</div>
         </div>
       ))}
     </div>

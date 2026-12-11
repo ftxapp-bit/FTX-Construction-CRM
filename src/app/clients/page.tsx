@@ -20,11 +20,11 @@ export default function ClientsPage() {
   }
 
   return (
-    <div style={{ padding: 32 }}>
-      <h1 style={{ fontSize: 24 }}>Clients</h1>
+    <div style={{ padding: '32px 32px 32px 48px' }}>
+      <h1 style={{ fontSize: 28, marginBottom: 16 }}>Clients</h1>
       <button onClick={add} style={{ background: '#16a34a', color: 'white', border: 'none', padding: '8px 16px', borderRadius: 6, marginBottom: 16 }}>+ Add Client</button>
       {list.map(c => (
-        <div key={c.id} style={{ border: '1px solid #ccc', padding: 12, marginBottom: 8, background: 'white' }}>
+        <div key={c.id} style={{ border: '1px solid #ccc', padding: 12, marginBottom: 8, background: 'white', borderRadius: 8 }}>
           {c.first_name} {c.last_name}
         </div>
       ))}

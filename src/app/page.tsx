@@ -1,10 +1,9 @@
 'use client'
-
 export default function Home() {
   return (
-    <div className="p-8">
-      <h1 className="text-2xl font-semibold mb-2">Home</h1>
-      <p className="text-gray-500">Welcome to FTX CRM.</p>
+    <div style={{ padding: '32px 32px 32px 48px' }}>
+      <h1 style={{ fontSize: 28, marginBottom: 8 }}>Home</h1>
+      <p style={{ color: '#6b7280' }}>Welcome to FTX CRM.</p>
     </div>
   )
 }
